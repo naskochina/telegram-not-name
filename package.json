@@ -1,19 +1,10 @@
 {
-  "name": "nsk-scanner-telegram",
+  "name": "nsk-alerts",
   "version": "1.0.0",
-  "description": "NSK Scanner -> Telegram: CoinGecko market scanner with trend persistence scoring",
-  "main": "scanner.js",
+  "private": true,
+  "description": "NSK scanner -> Telegram alerts (server-side, GitHub Actions)",
+  "type": "commonjs",
   "scripts": {
-    "scan": "node scanner.js",
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "keywords": [
-    "crypto",
-    "coingecko",
-    "telegram",
-    "scanner",
-    "trend-analysis"
-  ],
-  "author": "",
-  "license": "MIT"
+    "scan": "node scan.js"
+  }
 }
